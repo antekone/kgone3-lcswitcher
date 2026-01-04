@@ -1,0 +1,174 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "windows.h"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Polish resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_PLK)
+#ifdef _WIN32
+LANGUAGE LANG_POLISH, SUBLANG_DEFAULT
+#pragma code_page(1250)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 22, 17, 184, 84
+STYLE DS_SETFONT | DS_MODALFRAME | WS_CAPTION | WS_SYSMENU
+CAPTION "About"
+FONT 8, "Tahoma", 400, 0, 0xEE
+BEGIN
+    DEFPUSHBUTTON   "&Close",IDOK,132,66,44,14,WS_GROUP
+    LTEXT           "AGAiN Keymaker",IDC_STATIC,51,6,54,8
+    LTEXT           "done by XiVAKiN",IDC_STATIC,51,16,53,8
+    LTEXT           "Greets to: cHENDLER, DarkL0rd, pReJkEr, Brainrain",
+                    IDC_STATIC,51,36,114,18
+    ICON            IDI_ICON2,IDC_STATIC,12,12,21,20
+END
+
+IDD_MAINDIALOG DIALOGEX 0, 0, 152, 183
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | 
+    WS_SYSMENU
+CAPTION "Keymaker"
+FONT 8, "Tahoma", 400, 0, 0xEE
+BEGIN
+    CONTROL         "",IDC_BOX,"Static",SS_BLACKRECT | SS_NOTIFY | 
+                    SS_REALSIZEIMAGE | SS_SUNKEN,5,4,143,45
+    GROUPBOX        "",IDC_STATIC,6,72,141,88
+    EDITTEXT        IDC_SERIAL,12,142,129,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER,WS_EX_STATICEDGE
+    DEFPUSHBUTTON   "&Generate",IDOK,6,165,50,14,0,WS_EX_STATICEDGE
+    PUSHBUTTON      "&Quit",IDCANCEL,58,165,50,14,0,WS_EX_STATICEDGE
+    PUSHBUTTON      "&About",IDC_ABOUT,117,165,30,14,0,WS_EX_STATICEDGE
+    RTEXT           "AGAiN",IDC_STATIC,6,54,30,8
+    CTEXT           "PRESENTS a KEYMAKER for:",IDC_STATIC,37,54,108,8
+    CTEXT           "Program Name v1.04",IDC_HEADER,0,63,150,8
+    LTEXT           "Your serial number:",IDC_STATIC,12,106,63,8
+    EDITTEXT        IDC_NAME,12,90,129,12,ES_AUTOHSCROLL | NOT WS_BORDER,
+                    WS_EX_STATICEDGE
+    LTEXT           "Your machine ID:",IDC_STATIC,12,80,56,8
+    EDITTEXT        IDC_COMPANY,12,116,129,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER,WS_EX_STATICEDGE
+    LTEXT           "Your register code:",IDC_STATIC,12,131,62,8
+END
+
+IDD_OPTIONS DIALOGEX 0, 0, 142, 45
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Options"
+FONT 8, "Tahoma", 400, 0, 0xEE
+BEGIN
+    DEFPUSHBUTTON   "&Save",IDOK,19,24,50,14,0,WS_EX_STATICEDGE
+    PUSHBUTTON      "&Cancel",IDCANCEL,73,24,50,14,0,WS_EX_STATICEDGE
+    CONTROL         "&Enable visual effects (all keygens)?",IDC_CHECK1,
+                    "Button",BS_AUTOCHECKBOX | BS_CENTER | WS_TABSTOP,7,8,
+                    128,10
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#define APSTUDIO_HIDDEN_SYMBOLS\r\n"
+    "#include ""windows.h""\r\n"
+    "#undef APSTUDIO_HIDDEN_SYMBOLS\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        RIGHTMARGIN, 142
+        BOTTOMMARGIN, 77
+    END
+
+    IDD_MAINDIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 145
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_OPTIONS, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 135
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 38
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP1             BITMAP                  "smokin-again_sm.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON                    "32x32icon.ico"
+IDI_ICON2               ICON                    "48x48icon.ico"
+#endif    // Polish resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
